@@ -299,6 +299,18 @@
             word-wrap: break-word;
 
         }
+        .gradient-text-par {
+            background: var(--accent);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-align: left;
+            margin:auto;
+            line-height: 2.5;
+            max-width: 900px;
+            word-wrap: break-word;
+
+        }
         .gradient-text-project {
             background: var(--accent);
             -webkit-background-clip: text;
